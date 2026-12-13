@@ -602,12 +602,12 @@
   },
   "operations": {
     "handled_failure": {
-      "active": false,
+      "active": true,
       "failure_type": "DirectScraperRuntimeError",
-      "first_seen": "2026-12-12T22:23:53.783765+00:00",
+      "first_seen": "2026-12-13T00:23:57.031428+00:00",
       "last_alert_sent": null,
-      "last_recovery_sent": "2026-12-12T23:24:23.850237+00:00",
-      "last_seen": "2026-12-12T22:23:53.783765+00:00",
+      "last_recovery_sent": null,
+      "last_seen": "2026-12-13T00:23:57.031428+00:00",
       "suppressed_count": 1
     }
   },
