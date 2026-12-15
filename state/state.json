@@ -603,11 +603,11 @@
   },
   "operations": {
     "handled_failure": {
-      "active": true,
+      "active": false,
       "failure_type": "DirectScraperRuntimeError",
       "first_seen": "2026-12-14T12:23:25.614933+00:00",
       "last_alert_sent": null,
-      "last_recovery_sent": null,
+      "last_recovery_sent": "2026-12-15T06:23:36.793397+00:00",
       "last_seen": "2026-12-15T05:23:26.544420+00:00",
       "suppressed_count": 18
     }
