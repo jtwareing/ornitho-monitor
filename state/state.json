@@ -604,13 +604,13 @@
   },
   "operations": {
     "handled_failure": {
-      "active": false,
+      "active": true,
       "failure_type": "DirectScraperRuntimeError",
-      "first_seen": "2026-12-16T01:23:27.465920+00:00",
+      "first_seen": "2026-12-16T08:23:29.271233+00:00",
       "last_alert_sent": null,
-      "last_recovery_sent": "2026-12-16T07:23:31.270769+00:00",
-      "last_seen": "2026-12-16T06:23:27.165056+00:00",
-      "suppressed_count": 6
+      "last_recovery_sent": null,
+      "last_seen": "2026-12-16T08:23:29.271233+00:00",
+      "suppressed_count": 1
     }
   },
   "schema_version": 1
