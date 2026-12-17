@@ -269,6 +269,7 @@
             "604e802de5f5897ca2b7fb20f81ddbe24e81e44c49daeec841a9411ea096d891",
             "6098ed5cfa6184886c226b58f0506ab11aa198780ea9c0ca5a53d1182bfb2a2c",
             "6252d98b4b2811861f650d3b030bcbaab185bc8633847f4de24dad33dcf3eb7d",
+            "62c10ed208caefea023d4e4fda3918efd41f0230c8c3d4ed55b792b4902af4db",
             "6a2f77d55d7598feb5343289268e9986b8fb967d8f8433d088f6c424c8cd778c",
             "6ae73ba28f5ffa854e0b8902210d06ad1e6e3717811e9f0cb38b2fc992e3e1da",
             "6ed8fa06b1745c611782ad15c7f767ed6fbb0f26291b68257d152a4c7d2385ff",
@@ -606,11 +607,11 @@
   },
   "operations": {
     "handled_failure": {
-      "active": true,
+      "active": false,
       "failure_type": "DirectScraperRuntimeError",
       "first_seen": "2026-12-17T09:23:27.047618+00:00",
       "last_alert_sent": null,
-      "last_recovery_sent": null,
+      "last_recovery_sent": "2026-12-17T11:23:33.027283+00:00",
       "last_seen": "2026-12-17T10:23:25.872066+00:00",
       "suppressed_count": 2
     }
