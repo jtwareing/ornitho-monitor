@@ -442,6 +442,7 @@
             "178928c76ec61dbb8c413c12007b4951be880754743cf298acbe719dc2e86ba1",
             "281a2a944bd34ca2a255c82ad9d519b1cc42be9c3369231e4560ff6ea3c98614",
             "3ea692a2f293e242fe6fcb254a570c1c534b6d735af5a3c14684a4ef4f336d24",
+            "47a21444552ec4843e92567b5349247b1487c9bdfc708afe07e465da68de5f6e",
             "5796386267b97a5087527166025a356c3642d30d497aa62f221ecd3177149db6",
             "7538bde099e2f4387d1f023bdd69a624e33582dbd09ca0c473822a897f45489d",
             "80aa6a76a4ac8a18073c17b866b9847742f983ec294bf3b0a05c25590f89e003",
@@ -450,8 +451,10 @@
             "c82be9782c7e8e4e5bff3483fedb25e574ed8b85edb394dcf81996a13d52758b",
             "cc03e70d781bb4dc0c7f14fceb55eda3697b561ba2d2c93841d44fce471e152c",
             "d159440acad8e64a84282561f864e30c0f3a94b940fe00658a304d5ac43aec4b",
+            "d3398113a535f4b611c9cb8f45681354d2ed47690c7429a0a367b0814a1ba11b",
             "e141038c77563cb5879e7985af4a8080e44479f7623e86f1bfd951dbf182f685",
             "ef598045e37e61c00eb9ac283ab4a454f843388d6ca4ed8ddd162c39474669eb",
+            "f23b3566060d6ecc6290b19888708126ff3aa628409ecea1944be24ded229441",
             "fcb1fdf99c9eeec50d94375d7c75049890176215302d7b3e1af61e7fe32248bd"
           ]
         },
@@ -608,11 +611,11 @@
   },
   "operations": {
     "handled_failure": {
-      "active": true,
+      "active": false,
       "failure_type": "DirectScraperRuntimeError",
       "first_seen": "2026-12-19T08:23:29.713709+00:00",
       "last_alert_sent": null,
-      "last_recovery_sent": null,
+      "last_recovery_sent": "2026-12-19T17:23:40.762579+00:00",
       "last_seen": "2026-12-19T16:23:34.765304+00:00",
       "suppressed_count": 9
     }
