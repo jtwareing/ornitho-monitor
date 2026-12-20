@@ -618,8 +618,8 @@
       "first_seen": "2026-12-20T17:23:29.889744+00:00",
       "last_alert_sent": null,
       "last_recovery_sent": null,
-      "last_seen": "2026-12-20T22:23:32.035226+00:00",
-      "suppressed_count": 6
+      "last_seen": "2026-12-20T23:23:35.017952+00:00",
+      "suppressed_count": 7
     }
   },
   "schema_version": 1
