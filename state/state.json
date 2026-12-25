@@ -619,11 +619,11 @@
   },
   "operations": {
     "handled_failure": {
-      "active": true,
+      "active": false,
       "failure_type": "DirectScraperRuntimeError",
       "first_seen": "2026-12-25T06:23:31.282795+00:00",
       "last_alert_sent": null,
-      "last_recovery_sent": null,
+      "last_recovery_sent": "2026-12-25T07:23:43.586687+00:00",
       "last_seen": "2026-12-25T06:23:31.282795+00:00",
       "suppressed_count": 1
     }
